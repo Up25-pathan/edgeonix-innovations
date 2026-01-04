@@ -1,0 +1,28 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="10%" stop-color="#6366f1" />
+      <stop offset="60%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <linearGradient id="shadowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#4338ca" />
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="100%" y2="0">
+      <stop offset="0%" stop-color="white" stop-opacity="0" />
+      <stop offset="50%" stop-color="white" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="white" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <path d="M15 10 L40 10 L40 90 L15 90 Z" fill="#1e1b4b" />
+  <path d="M15 10 L85 10 L75 30 L40 30 L40 10 Z" fill="url(#mainGrad)" />
+  <path d="M85 10 L90 15 L80 35 L75 30 Z" fill="#f97316" opacity="0.8" />
+  <path d="M15 30 L75 30 L65 35 L15 35 Z" fill="url(#shadowGrad)" />
+  <path d="M40 42 L75 42 L80 58 L40 58 Z" fill="url(#mainGrad)" />
+  <path d="M75 42 L80 58 L75 62 L70 46 Z" fill="#4338ca" opacity="0.5" />
+  <path d="M40 65 L80 65 L90 70 L40 70 Z" fill="#818cf8" opacity="0.5" />
+  <path d="M15 70 L90 70 L100 90 L15 90 Z" fill="url(#mainGrad)" />
+  <path d="M35 10 L35 90" stroke="black" stroke-opacity="0.2" stroke-width="1" />
+  <path d="M20 10 L50 10 L30 90 L0 90 Z" fill="url(#shine)" style="mix-blend-mode: overlay" />
+</svg>
